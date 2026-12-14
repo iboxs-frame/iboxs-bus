@@ -1,0 +1,21 @@
+{
+    "name": "iboxs/iboxs-bus",
+    "type": "library",
+    "license": "Apache-2.0",
+    "authors": [
+        {
+            "name": "itlattice",
+            "email": "itlattice@gmail.com"
+        }
+    ],
+    "require": {
+        
+    },
+    "autoload": {
+        "psr-4": {
+            "iboxs\\": "src"
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
