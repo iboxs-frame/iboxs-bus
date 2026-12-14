@@ -1,11 +1,12 @@
 {
-    "name": "iboxs/iboxs-bus",
+    "name": "iboxs/bus",
+    "description": "IBOXS事件总线",
     "type": "1",
     "license": "MIT",
     "authors": [
         {
-            "name": "itlattice",
-            "email": "itlattice@gmail.com"
+            "name": "zqu",
+            "email": "zqu1016@qq.com"
         }
     ],
     "require": {
@@ -13,7 +14,7 @@
     },
     "autoload": {
         "psr-4": {
-            "iboxs\\": "src"
+            "iboxs\\bus\\": "src/"
         }
     }
 }
